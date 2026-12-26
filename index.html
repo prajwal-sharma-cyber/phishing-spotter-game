@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phishing Spotter Game</title><link rel="stylesheet" href="style.css"></head><body>
+<main><h1>🎣 Phishing Spotter</h1><p>Is each email <b>phishing</b> or <b>legit</b>? Check sender, links, urgency and requests. Educational only — all emails are fictional.</p>
+<div id="hud">Score: <span id="score">0</span> · Round <span id="round">1</span>/<span id="total"></span></div>
+<article id="card"></article>
+<div><button onclick="answer(true)">🚩 Phishing</button><button onclick="answer(false)">✅ Legit</button></div>
+<p id="feedback" aria-live="polite"></p><button id="next" hidden onclick="next()">Next →</button></main>
+<script src="game.js"></script></body></html>
